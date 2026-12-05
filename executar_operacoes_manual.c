@@ -1,5 +1,6 @@
 #include <stdio.h>
 #include "operacoes.h"
+#include "limpar_tela.h"
 
 void executar_operacoes_manual(void)
 {
@@ -15,6 +16,7 @@ void executar_operacoes_manual(void)
     opcao = 0;
     while (opcao != 5) {
         opcao = menu_operacoes();
+        limpar_tela();
 
         if (opcao == 1)
             operacao_inserir(agenda);

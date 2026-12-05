@@ -17,6 +17,8 @@ void executar_testes(void)
     imprimir_resultado("inserir Ana", agenda_inserir(agenda, "Ana", "923000222", "ana@email.com"));
     imprimir_resultado("inserir Bruno", agenda_inserir(agenda, "Bruno", "923000333", "bruno@email.com"));
     imprimir_resultado("inserir Ana (duplicado)", agenda_inserir(agenda, "Ana", "999999999", "outro@email.com"));
+    imprimir_resultado("inserir Diana (telefone invalido)", agenda_inserir(agenda, "Diana", "12345678901", "diana@email.com"));
+    imprimir_resultado("inserir Eva (email invalido)", agenda_inserir(agenda, "Eva", "923000444", "eva-email.com"));
 
     agenda_listar(agenda);
     printf("Tamanho: %zu\n", agenda_tamanho(agenda));

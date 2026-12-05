@@ -2,7 +2,7 @@
 #define CONTACTO_H
 
 #define NOME_MAX 50
-#define TELEFONE_MAX 20
+#define TELEFONE_MAX 10
 #define EMAIL_MAX 50
 
 typedef struct {
