@@ -1,6 +1,20 @@
+
 #include <stdio.h>
+#include <ctype.h>
 #include "operacoes.h"
 #include "entrada.h"
+
+static int nome_valido(const char *nome)
+{
+    while (*nome != '\0') {
+        if (!isspace((unsigned char)*nome))
+            return 1;
+
+        nome++;
+    }
+
+    return 0;
+}
 
 void operacao_inserir(Agenda *agenda)
 {
@@ -9,10 +23,18 @@ void operacao_inserir(Agenda *agenda)
     char email[100];
     AgendaResultado resultado;
 
-    printf("Nome: ");
-    ler_linha(nome, sizeof(nome));
+    do {
+        printf("Nome: ");
+        ler_linha(nome, sizeof(nome));
+
+        if (!nome_valido(nome))
+            printf("Erro: o nome nao pode estar vazio. Tente novamente.\n");
+
+    } while (!nome_valido(nome));
+
     printf("Telefone (ate 9 digitos): ");
     ler_linha(telefone, sizeof(telefone));
+
     printf("Email (nome@dominio.ext): ");
     ler_linha(email, sizeof(email));
 
