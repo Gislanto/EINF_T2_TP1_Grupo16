@@ -1,6 +1,6 @@
 # Agenda de Contactos
 
-1º Trabalho prático de Estrutura de Dados I — EIN, Variante B.
+2º Trabalho prático de Estrutura de Dados I — EIN, Variante B.
 
 Agenda de contactos (nome, telefone, email) implementada em C puro, usando uma
 lista ligada ordenada por nome como TAD (Tipo Abstrato de Dados).
